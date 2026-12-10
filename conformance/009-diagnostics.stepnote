@@ -1,0 +1,8 @@
+figure: Broken
+dance: waltz
+1 LF fwrd 1
+2 RF side 2 turn=3/4X fw=HT@50%
+LF close 3 cbn
+3 RF side:huge 1
+4 LF fwd 2 3
+foo: bar

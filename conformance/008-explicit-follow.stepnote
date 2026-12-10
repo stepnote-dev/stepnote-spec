@@ -1,0 +1,10 @@
+figure: Waltz box, explicit follow
+dance: waltz
+---
+1 LF fwd   1
+2 RF side  2
+3 LF close 3
+=== follow
+1 RF back  1
+2 LF side  2 fw=TH
+3 RF close 3

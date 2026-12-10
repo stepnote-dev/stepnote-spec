@@ -1,0 +1,213 @@
+{
+  "kind": "figure",
+  "name": "Broken",
+  "meter": 3,
+  "tempo": 90,
+  "total": 6,
+  "endAlign": "LOD",
+  "frame0": {
+    "pos": "",
+    "hands": "",
+    "arms": {
+      "L": "",
+      "R": ""
+    }
+  },
+  "steps": [
+    {
+      "i": 0,
+      "foot": "RF",
+      "dir": "side",
+      "len": 1,
+      "t0": 0,
+      "dur": 1,
+      "x": 0.68,
+      "y": 0,
+      "rot": 0,
+      "cx": 0.22,
+      "cy": 0,
+      "wx": 0.68,
+      "wy": 0,
+      "from": {
+        "x": 0.24,
+        "y": 0
+      },
+      "contacts": [
+        {
+          "atom": "T",
+          "at": 0
+        }
+      ],
+      "frame": {
+        "pos": "",
+        "hands": "",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": []
+    },
+    {
+      "i": 1,
+      "foot": "LF",
+      "dir": "close",
+      "len": 1,
+      "t0": 1,
+      "dur": 1,
+      "x": 0.2,
+      "y": 0,
+      "rot": 0,
+      "cx": 0.44,
+      "cy": 0,
+      "wx": 0.2,
+      "wy": 0,
+      "from": {
+        "x": -0.24,
+        "y": 0
+      },
+      "contacts": [
+        {
+          "atom": "T",
+          "at": 0
+        },
+        {
+          "atom": "H",
+          "at": 0.5
+        }
+      ],
+      "frame": {
+        "pos": "",
+        "hands": "",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": []
+    },
+    {
+      "i": 2,
+      "foot": "RF",
+      "dir": "side",
+      "len": 1,
+      "t0": 2,
+      "dur": 1,
+      "x": 1.12,
+      "y": 0,
+      "rot": 0,
+      "cx": 0.66,
+      "cy": 0,
+      "wx": 1.12,
+      "wy": 0,
+      "from": {
+        "x": 0.68,
+        "y": 0
+      },
+      "contacts": [
+        {
+          "atom": "T",
+          "at": 0
+        }
+      ],
+      "frame": {
+        "pos": "",
+        "hands": "",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": []
+    },
+    {
+      "i": 3,
+      "foot": "LF",
+      "dir": "fwd",
+      "len": 1,
+      "t0": 3,
+      "dur": 3,
+      "x": 0.64,
+      "y": -1,
+      "rot": 0,
+      "cx": 0.88,
+      "cy": -0.5,
+      "wx": 0.64,
+      "wy": -1,
+      "from": {
+        "x": 0.2,
+        "y": 0
+      },
+      "contacts": [
+        {
+          "atom": "H",
+          "at": 0
+        },
+        {
+          "atom": "T",
+          "at": 1.5
+        }
+      ],
+      "frame": {
+        "pos": "",
+        "hands": "",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": []
+    }
+  ],
+  "diag": [
+    {
+      "level": "error",
+      "code": "SN004",
+      "line": 3,
+      "msg": "Unknown direction \"fwrd\".",
+      "hint": "Did you mean \"fwd\"? Directions: fwd, back, side, close, fs, bs, xf, xb, ip, or an angle like 45deg, -90deg, 1/8R."
+    },
+    {
+      "level": "error",
+      "code": "SN007",
+      "line": 4,
+      "msg": "Cannot read turn=3/4X.",
+      "hint": "Use degrees (90, -45, 90deg) or a fraction with a side (1/4R, 1/8L)."
+    },
+    {
+      "level": "warn",
+      "code": "SN009",
+      "line": 4,
+      "msg": "Footwork \"HT@50%\": Times go on single contacts, not on HT (write H>T).",
+      "hint": "Use H, T, B, F, IE or HT, TH, BF, HF, WF. Times look like H@0>T@70%."
+    },
+    {
+      "level": "error",
+      "code": "SN016",
+      "line": 5,
+      "msg": "Cannot read \"cbn\".",
+      "hint": "Did you mean \"cbm\"?"
+    },
+    {
+      "level": "error",
+      "code": "SN017",
+      "line": 6,
+      "msg": "Unknown size \"huge\".",
+      "hint": "Did you mean \"lunge\"? Sizes: tiny, small, half, three-quarter, full, long, reaching, extended, or a number."
+    },
+    {
+      "level": "warn",
+      "code": "SN015",
+      "line": 7,
+      "msg": "A second count \"3\" on one step (ignored).",
+      "hint": "Write a span as 4-1 for one step held over two counts."
+    },
+    {
+      "level": "error",
+      "code": "SN021",
+      "line": 8,
+      "msg": "Header line \"foo:\" after the body has started.",
+      "hint": "Move it above the first step."
+    }
+  ]
+}

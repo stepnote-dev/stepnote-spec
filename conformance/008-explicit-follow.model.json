@@ -1,0 +1,129 @@
+{
+  "kind": "figure",
+  "name": "Waltz box, explicit follow",
+  "meter": 3,
+  "tempo": 90,
+  "total": 3,
+  "endAlign": "LOD",
+  "frame0": {
+    "pos": "",
+    "hands": "",
+    "arms": {
+      "L": "",
+      "R": ""
+    }
+  },
+  "steps": [
+    {
+      "i": 0,
+      "foot": "LF",
+      "dir": "fwd",
+      "len": 1,
+      "t0": 0,
+      "dur": 1,
+      "x": -0.24,
+      "y": -1,
+      "rot": 0,
+      "cx": 0,
+      "cy": -0.5,
+      "wx": -0.24,
+      "wy": -1,
+      "from": {
+        "x": -0.24,
+        "y": 0
+      },
+      "contacts": [
+        {
+          "atom": "H",
+          "at": 0
+        },
+        {
+          "atom": "T",
+          "at": 0.5
+        }
+      ],
+      "frame": {
+        "pos": "",
+        "hands": "",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": []
+    },
+    {
+      "i": 1,
+      "foot": "RF",
+      "dir": "side",
+      "len": 1,
+      "t0": 1,
+      "dur": 1,
+      "x": 0.68,
+      "y": -1,
+      "rot": 0,
+      "cx": 0.22,
+      "cy": -1,
+      "wx": 0.68,
+      "wy": -1,
+      "from": {
+        "x": 0.24,
+        "y": 0
+      },
+      "contacts": [
+        {
+          "atom": "T",
+          "at": 0
+        }
+      ],
+      "frame": {
+        "pos": "",
+        "hands": "",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": []
+    },
+    {
+      "i": 2,
+      "foot": "LF",
+      "dir": "close",
+      "len": 1,
+      "t0": 2,
+      "dur": 1,
+      "x": 0.2,
+      "y": -1,
+      "rot": 0,
+      "cx": 0.44,
+      "cy": -1,
+      "wx": 0.2,
+      "wy": -1,
+      "from": {
+        "x": -0.24,
+        "y": -1
+      },
+      "contacts": [
+        {
+          "atom": "T",
+          "at": 0
+        },
+        {
+          "atom": "H",
+          "at": 0.5
+        }
+      ],
+      "frame": {
+        "pos": "",
+        "hands": "",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": []
+    }
+  ],
+  "diag": []
+}

@@ -1,0 +1,12 @@
+figure: Sizes
+dance: cha-cha
+---
+1 LF side:small     4
+2 RF close          &
+3 LF side:tiny      1
+4 RF side:full      2
+5 LF close          3
+6 RF side:reaching  4
+7 LF fwd len=0.6    1
+8 RF fwd size=long  2
+9 LF back:extended  3

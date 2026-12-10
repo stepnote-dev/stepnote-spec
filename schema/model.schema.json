@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://stepnote.dev/schema/0.2/model.schema.json",
+  "title": "Stepnote derived figure model",
+  "description": "The conformance-relevant part of a built figure (stepnote.md sections 9, 11, 15). Renderers MUST derive these values; tolerance 0.001 stride, 0.01 beat, 0.01 degree.",
+  "type": "object",
+  "required": ["kind", "name", "meter", "tempo", "total", "endAlign", "frame0", "steps", "diag"],
+  "properties": {
+    "kind": { "const": "figure" },
+    "name": { "type": "string" },
+    "meter": { "type": "integer", "minimum": 1 },
+    "tempo": { "type": "number", "exclusiveMinimum": 0 },
+    "total": { "description": "Total beats.", "type": "number", "minimum": 0 },
+    "endAlign": { "description": "Final facing, as an alignment name or degrees.", "type": "string" },
+    "frame0": { "$ref": "#/$defs/frame", "description": "Hold and arms before the first step." },
+    "steps": { "type": "array", "items": { "$ref": "#/$defs/derivedStep" } },
+    "diag": { "type": "array", "items": { "$ref": "ast.schema.json#/$defs/diagnostic" } }
+  },
+  "$defs": {
+    "point": {
+      "type": "object",
+      "required": ["x", "y"],
+      "properties": { "x": { "type": "number" }, "y": { "type": "number" } }
+    },
+    "frame": {
+      "type": "object",
+      "required": ["pos", "hands", "arms"],
+      "properties": {
+        "pos": { "description": "Position code; empty when not stated.", "type": "string" },
+        "hands": { "description": "Hand hold; empty when not stated.", "type": "string" },
+        "arms": {
+          "type": "object",
+          "required": ["L", "R"],
+          "properties": { "L": { "type": "string" }, "R": { "type": "string" } },
+          "description": "Free arms; empty when never stated (in hold)."
+        }
+      }
+    },
+    "derivedStep": {
+      "type": "object",
+      "required": ["i", "foot", "dir", "len", "t0", "dur", "x", "y", "rot", "cx", "cy", "wx", "wy", "from", "contacts", "frame", "change"],
+      "properties": {
+        "i": { "description": "0-based step index.", "type": "integer", "minimum": 0 },
+        "foot": { "enum": ["LF", "RF"] },
+        "dir": { "type": "string" },
+        "len": { "description": "Effective size in strides.", "type": "number", "minimum": 0 },
+        "t0": { "type": "number", "minimum": 0 },
+        "dur": { "type": "number", "exclusiveMinimum": 0 },
+        "x": { "type": "number" },
+        "y": { "type": "number" },
+        "rot": { "description": "Facing after the step, degrees clockwise from up.", "type": "number" },
+        "cx": { "type": "number" },
+        "cy": { "type": "number" },
+        "wx": { "description": "Weight point: position of the weight-bearing foot after the step.", "type": "number" },
+        "wy": { "type": "number" },
+        "from": { "$ref": "#/$defs/point", "description": "Where the moving foot was before the step." },
+        "frame": { "$ref": "#/$defs/frame", "description": "Hold and arms in effect from this step on (section 11.5)." },
+        "change": {
+          "description": "Which parts of the frame this step changes.",
+          "type": "array",
+          "items": { "enum": ["pos", "hands", "arms"] }
+        },
+        "contacts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["atom", "at"],
+            "properties": {
+              "atom": { "enum": ["H", "T", "B", "IE", "F", "WF"] },
+              "at": { "description": "Beats from the step start.", "type": "number", "minimum": 0 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

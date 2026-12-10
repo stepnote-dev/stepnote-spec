@@ -1,0 +1,14 @@
+figure: Cha-cha basic
+dance: cha-cha
+timing: 2 3 4&1
+---
+1 LF fwd   2
+2 RF ip    3
+3 LF side  4
+4 RF close &
+5 LF side  1
+6 RF back  2
+7 LF ip    3
+8 RF side  4
+9 LF close &
+10 RF side 1

@@ -1,0 +1,12 @@
+figure: Whisk and chassé from PP
+dance: waltz
+pos: closed
+hands: L-R
+---
+1 LF fwd    1
+2 RF side   2
+3 LF xb     3   pos=PP
+4 RF fwd    1   pos=pp          # same as before: not a change
+5 LF fs     2   arms=R:out
+6 RF close  &   arms=r:-
+7 LF side   3   pos=CL hands=both arms=L:wave

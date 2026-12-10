@@ -1,0 +1,8 @@
+routine: Foxtrot demo
+dance: foxtrot
+room: 12x8
+start: 1.5,1 LOD
+---
+[[Slow walks]] x3
+[[Corner left]]
+[[Missing figure]]

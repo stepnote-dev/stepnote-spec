@@ -1,0 +1,96 @@
+(* Stepnote 0.2 grammar, ISO/IEC 14977 EBNF.
+   Quoted terminals are case-insensitive. Whitespace separates tokens and is not shown.
+   A comment, from "#" (at line start or after whitespace) to end of line, may follow any line.
+   See stepnote.md section 19 for the semantic rules that disambiguate this grammar. *)
+
+block          = { line , newline } , [ line ] ;
+line           = header | separator | panel | section | step | figure-ref | blank ;
+blank          = ;
+
+(* ---- header ---- *)
+header         = key , ":" , value ;              (* only before the first body line *)
+key            = letter , { letter | digit | "-" } ;
+value          = { any-char } ;
+separator      = "-" , "-" , "-" , { "-" } ;      (* ends the header *)
+
+(* ---- body structure ---- *)
+panel          = "|" , [ label ] ;
+label          = { any-char } ;
+section        = "===" , { "=" } , ( "follow" | "follower" ) ;
+
+(* ---- steps ---- *)
+step           = [ index ] , foot , direction , { trailing } ;
+index          = integer , [ "." ] ;
+foot           = "LF" | "RF" | "L" | "R" ;
+direction      = ( dir-name | angle ) , [ ":" , size ] ;
+dir-name       = "fwd" | "forward" | "f"
+               | "back" | "backward" | "bk" | "b"
+               | "side" | "sd"
+               | "close" | "cl"
+               | "fs" | "fwd-side" | "forward-side" | "diag-fwd" | "df"
+               | "bs" | "back-side" | "diag-back" | "db"
+               | "xf" | "cross-front" | "cross"
+               | "xb" | "cross-back"
+               | "ip" | "in-place" | "replace" | "rec" ;
+angle          = signed-number , ( "deg" | "°" )
+               | number , ( "L" | "R" )
+               | integer , "/" , integer , ( "L" | "R" ) ;
+
+size           = number | size-word ;
+size-word      = "zero" | "none" | "tiny" | "xs" | "small" | "sm" | "half"
+               | "three-quarter" | "3q" | "medium" | "md" | "full" | "normal" | "walk"
+               | "long" | "lg" | "reaching" | "reach" | "xl" | "extended" | "lunge" | "xxl" ;
+
+trailing       = count | flag | modifier ;        (* at most one count per step *)
+
+count          = beat , [ "-" , beat ] | "S" | "Q" | "&" | "a" ;
+beat           = integer , [ "&" | "a" | "e" ] ;
+
+flag           = "cbm" | "cbmp" | "noweight" | "nw" | "pivot" ;
+
+modifier       = ( "len" | "size" ) , "=" , size
+               | "turn"  , "=" , turn
+               | "align" , "=" , alignment
+               | "fw"    , "=" , footwork
+               | "sway"  , "=" , ( "L" | "R" | "0" | "none" )
+               | "rf"    , "=" , word
+               | "hold"  , "=" , word
+               | "beats" , "=" , number
+               | "pos"   , "=" , word
+               | "hands" , "=" , word
+               | "arms"  , "=" , arms
+               | "note"  , "=" , ( quoted | word )
+               | ext-key , "=" , ( quoted | word ) ;
+ext-key        = "x-" , key ;
+arms           = arm-set , { "," , arm-set } ;
+arm-set        = [ ( "L" | "R" ) , ":" ] , ( word | "-" ) ;
+
+turn           = signed-number , [ "deg" | "°" ]
+               | number , ( "L" | "R" )
+               | [ sign ] , integer , "/" , integer , [ "L" | "R" ] ;
+
+alignment      = "LOD" | "DW" | "W" | "WALL" | "DWC" | "ALOD" | "AGAINST" | "AGAINST-LOD"
+               | "DCC" | "C" | "CENTRE" | "CENTER" | "DC"
+               | signed-number , ( "deg" | "°" ) ;
+
+footwork       = contact , { ( ">" | "-" ) , contact } ;
+contact        = atom , [ "@" , time ] | shorthand ;
+atom           = "H" | "T" | "B" | "IE" | "F" | "WF" ;
+shorthand      = "HT" | "TH" | "BF" | "HF" ;      (* no time allowed *)
+time           = number , [ "%" ] ;
+
+(* ---- routines and patterns ---- *)
+figure-ref     = "[[" , target , [ "|" , display ] , "]]" , [ ( "x" | "X" ) , integer ] ;
+target         = [ note-path ] , { "#" , heading } , [ "#^" , block-id ] ;
+note-path      = { any-char - ( "]" | "|" | "#" ) } ;
+heading        = { any-char - ( "]" | "|" | "#" | "^" ) } ;
+block-id       = ( letter | digit ) , { letter | digit | "-" | "_" } ;
+display        = { any-char - "]" } ;
+
+(* ---- terminals ---- *)
+signed-number  = [ sign ] , number ;
+sign           = "+" | "-" ;
+number         = integer , [ "." , digit , { digit } ] ;
+integer        = digit , { digit } ;
+word           = non-space , { non-space } ;
+quoted         = '"' , { any-char - '"' } , '"' ;

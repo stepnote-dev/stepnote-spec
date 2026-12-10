@@ -1,0 +1,189 @@
+{
+  "kind": "figure",
+  "name": "Step touch",
+  "meter": 4,
+  "tempo": 140,
+  "total": 8,
+  "endAlign": "LOD",
+  "frame0": {
+    "pos": "",
+    "hands": "",
+    "arms": {
+      "L": "",
+      "R": ""
+    }
+  },
+  "steps": [
+    {
+      "i": 0,
+      "foot": "LF",
+      "dir": "side",
+      "len": 0.5,
+      "t0": 0,
+      "dur": 1,
+      "x": -0.46,
+      "y": 0,
+      "rot": 0,
+      "cx": -0.11,
+      "cy": 0,
+      "wx": -0.46,
+      "wy": 0,
+      "from": {
+        "x": -0.24,
+        "y": 0
+      },
+      "contacts": [
+        {
+          "atom": "F",
+          "at": 0
+        }
+      ],
+      "frame": {
+        "pos": "",
+        "hands": "",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": []
+    },
+    {
+      "i": 1,
+      "foot": "RF",
+      "dir": "close",
+      "len": 0.5,
+      "t0": 1,
+      "dur": 1,
+      "x": 0.02,
+      "y": 0,
+      "rot": 0,
+      "cx": -0.22,
+      "cy": 0,
+      "wx": -0.46,
+      "wy": 0,
+      "from": {
+        "x": 0.24,
+        "y": 0
+      },
+      "contacts": [
+        {
+          "atom": "F",
+          "at": 0
+        }
+      ],
+      "frame": {
+        "pos": "",
+        "hands": "",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": []
+    },
+    {
+      "i": 2,
+      "foot": "RF",
+      "dir": "side",
+      "len": 0.5,
+      "t0": 2,
+      "dur": 1,
+      "x": 0.24,
+      "y": 0,
+      "rot": 0,
+      "cx": -0.11,
+      "cy": 0,
+      "wx": 0.24,
+      "wy": 0,
+      "from": {
+        "x": 0.02,
+        "y": 0
+      },
+      "contacts": [
+        {
+          "atom": "F",
+          "at": 0
+        }
+      ],
+      "frame": {
+        "pos": "",
+        "hands": "",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": []
+    },
+    {
+      "i": 3,
+      "foot": "LF",
+      "dir": "close",
+      "len": 0.5,
+      "t0": 3,
+      "dur": 1,
+      "x": -0.24,
+      "y": 0,
+      "rot": 0,
+      "cx": 0,
+      "cy": 0,
+      "wx": 0.24,
+      "wy": 0,
+      "from": {
+        "x": -0.46,
+        "y": 0
+      },
+      "contacts": [
+        {
+          "atom": "F",
+          "at": 0
+        }
+      ],
+      "frame": {
+        "pos": "",
+        "hands": "",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": []
+    },
+    {
+      "i": 4,
+      "foot": "LF",
+      "dir": "fwd",
+      "len": 0.5,
+      "t0": 4,
+      "dur": 4,
+      "x": -0.24,
+      "y": -0.5,
+      "rot": 0,
+      "cx": 0,
+      "cy": -0.25,
+      "wx": -0.24,
+      "wy": -0.5,
+      "from": {
+        "x": -0.24,
+        "y": 0
+      },
+      "contacts": [
+        {
+          "atom": "F",
+          "at": 0
+        }
+      ],
+      "frame": {
+        "pos": "",
+        "hands": "",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": []
+    }
+  ],
+  "diag": []
+}

@@ -1,0 +1,11 @@
+figure: Tango basic
+dance: tango
+tempo: 32 bars
+enter: DW
+exit: DW
+---
+1 LF fwd   S
+2 RF fwd   S
+3 LF fwd   Q
+4 RF side  Q
+5 LF close S

@@ -1,0 +1,291 @@
+{
+  "kind": "figure",
+  "name": "Whisk and chassé from PP",
+  "meter": 3,
+  "tempo": 90,
+  "total": 6,
+  "endAlign": "LOD",
+  "frame0": {
+    "pos": "CL",
+    "hands": "L-R",
+    "arms": {
+      "L": "",
+      "R": ""
+    }
+  },
+  "steps": [
+    {
+      "i": 0,
+      "foot": "LF",
+      "dir": "fwd",
+      "len": 1,
+      "t0": 0,
+      "dur": 1,
+      "x": -0.24,
+      "y": -1,
+      "rot": 0,
+      "cx": 0,
+      "cy": -0.5,
+      "wx": -0.24,
+      "wy": -1,
+      "from": {
+        "x": -0.24,
+        "y": 0
+      },
+      "contacts": [
+        {
+          "atom": "H",
+          "at": 0
+        },
+        {
+          "atom": "T",
+          "at": 0.5
+        }
+      ],
+      "frame": {
+        "pos": "CL",
+        "hands": "L-R",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": []
+    },
+    {
+      "i": 1,
+      "foot": "RF",
+      "dir": "side",
+      "len": 1,
+      "t0": 1,
+      "dur": 1,
+      "x": 0.68,
+      "y": -1,
+      "rot": 0,
+      "cx": 0.22,
+      "cy": -1,
+      "wx": 0.68,
+      "wy": -1,
+      "from": {
+        "x": 0.24,
+        "y": 0
+      },
+      "contacts": [
+        {
+          "atom": "T",
+          "at": 0
+        }
+      ],
+      "frame": {
+        "pos": "CL",
+        "hands": "L-R",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": []
+    },
+    {
+      "i": 2,
+      "foot": "LF",
+      "dir": "xb",
+      "len": 1,
+      "t0": 2,
+      "dur": 1,
+      "x": 1.064,
+      "y": -0.55,
+      "rot": 0,
+      "cx": 0.872,
+      "cy": -0.775,
+      "wx": 1.064,
+      "wy": -0.55,
+      "from": {
+        "x": -0.24,
+        "y": -1
+      },
+      "contacts": [
+        {
+          "atom": "T",
+          "at": 0
+        }
+      ],
+      "frame": {
+        "pos": "PP",
+        "hands": "L-R",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": [
+        "pos"
+      ]
+    },
+    {
+      "i": 3,
+      "foot": "RF",
+      "dir": "fwd",
+      "len": 1,
+      "t0": 3,
+      "dur": 1,
+      "x": 1.544,
+      "y": -1.55,
+      "rot": 0,
+      "cx": 1.304,
+      "cy": -1.05,
+      "wx": 1.544,
+      "wy": -1.55,
+      "from": {
+        "x": 0.68,
+        "y": -1
+      },
+      "contacts": [
+        {
+          "atom": "H",
+          "at": 0
+        },
+        {
+          "atom": "T",
+          "at": 0.5
+        }
+      ],
+      "frame": {
+        "pos": "PP",
+        "hands": "L-R",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": []
+    },
+    {
+      "i": 4,
+      "foot": "LF",
+      "dir": "fs",
+      "len": 1,
+      "t0": 4,
+      "dur": 0.5,
+      "x": 0.664,
+      "y": -2.25,
+      "rot": 0,
+      "cx": 1.104,
+      "cy": -1.9,
+      "wx": 0.664,
+      "wy": -2.25,
+      "from": {
+        "x": 1.064,
+        "y": -0.55
+      },
+      "contacts": [
+        {
+          "atom": "H",
+          "at": 0
+        },
+        {
+          "atom": "T",
+          "at": 0.25
+        }
+      ],
+      "frame": {
+        "pos": "PP",
+        "hands": "L-R",
+        "arms": {
+          "L": "",
+          "R": "out"
+        }
+      },
+      "change": [
+        "arms"
+      ]
+    },
+    {
+      "i": 5,
+      "foot": "RF",
+      "dir": "close",
+      "len": 1,
+      "t0": 4.5,
+      "dur": 0.5,
+      "x": 1.144,
+      "y": -2.25,
+      "rot": 0,
+      "cx": 0.904,
+      "cy": -2.25,
+      "wx": 1.144,
+      "wy": -2.25,
+      "from": {
+        "x": 1.544,
+        "y": -1.55
+      },
+      "contacts": [
+        {
+          "atom": "T",
+          "at": 0
+        },
+        {
+          "atom": "H",
+          "at": 0.25
+        }
+      ],
+      "frame": {
+        "pos": "PP",
+        "hands": "L-R",
+        "arms": {
+          "L": "",
+          "R": "in"
+        }
+      },
+      "change": [
+        "arms"
+      ]
+    },
+    {
+      "i": 6,
+      "foot": "LF",
+      "dir": "side",
+      "len": 1,
+      "t0": 5,
+      "dur": 1,
+      "x": 0.224,
+      "y": -2.25,
+      "rot": 0,
+      "cx": 0.684,
+      "cy": -2.25,
+      "wx": 0.224,
+      "wy": -2.25,
+      "from": {
+        "x": 0.664,
+        "y": -2.25
+      },
+      "contacts": [
+        {
+          "atom": "T",
+          "at": 0
+        }
+      ],
+      "frame": {
+        "pos": "CL",
+        "hands": "BOTH",
+        "arms": {
+          "L": "wave",
+          "R": "in"
+        }
+      },
+      "change": [
+        "pos",
+        "hands",
+        "arms"
+      ]
+    }
+  ],
+  "diag": [
+    {
+      "level": "warn",
+      "code": "SN019",
+      "line": 12,
+      "msg": "Unknown arm position \"L:wave\" (kept as written).",
+      "hint": "Write L:out or R:up; positions: in, out, up, fwd, hip, low, or - for back in hold."
+    }
+  ]
+}

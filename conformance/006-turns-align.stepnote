@@ -1,0 +1,11 @@
+figure: Quarter-turn box
+dance: waltz
+enter: LOD
+exit: W
+---
+1 LF fwd   1
+2 RF side  2 turn=1/8R
+3 LF close 3 turn=45deg
+4 RF back  1
+5 LF side  2 align=W
+6 RF close 3

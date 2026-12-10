@@ -1,0 +1,10 @@
+figure: Step touch
+dance: swing
+draw: weight, arrows, numbers, counts, marker
+weight: RF
+---
+1 LF side  1
+2 RF close 2 noweight
+3 RF side  3
+4 LF close 4 nw
+5 LF fwd   1

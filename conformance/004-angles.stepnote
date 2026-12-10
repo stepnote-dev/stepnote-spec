@@ -1,0 +1,12 @@
+figure: Star points
+dance: line
+size: half
+---
+1 RF 45deg        1 noweight
+2 RF close        2 noweight
+3 RF 90deg        3 noweight
+4 RF close        4
+5 LF -135deg:small 5
+6 RF ip           6
+7 LF -45deg:full  7
+8 RF 1/8R         8

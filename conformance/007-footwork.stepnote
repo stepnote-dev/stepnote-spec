@@ -1,0 +1,8 @@
+figure: Walk variations
+dance: foxtrot
+---
+1 LF fwd S
+2 RF fwd S fw=F
+3 LF fwd S fw=H@0>T@75%
+4 RF fwd S fw=T@0>H@1.5
+5 LF fwd Q fw=HT@50%

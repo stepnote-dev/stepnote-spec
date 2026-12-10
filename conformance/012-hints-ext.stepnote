@@ -1,0 +1,12 @@
+stepnote: 0.2
+figure: Hints
+dance: rumba
+layout: in-place
+partner: overlay
+show: figure, table
+hide: path, arrows
+x-studio: Main hall
+---
+1 LF fwd 2 x-cue="press"
+2 RF ip 3
+3 LF close 4-1

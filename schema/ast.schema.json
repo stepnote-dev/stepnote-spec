@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://stepnote.dev/schema/0.2/ast.schema.json",
+  "title": "Stepnote AST",
+  "description": "The result of parsing one Stepnote block (stepnote.md section 20, stage 1). Derived values such as positions and durations are not part of the AST; see model.schema.json.",
+  "type": "object",
+  "required": ["kind", "name", "meta", "steps", "follow", "refs", "marks", "diag"],
+  "additionalProperties": false,
+  "properties": {
+    "kind": { "enum": ["figure", "routine", "pattern"] },
+    "name": { "type": "string" },
+    "meta": {
+      "description": "Header fields, lower-case keys, values as written (unquoted).",
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "steps": { "type": "array", "items": { "$ref": "#/$defs/step" } },
+    "follow": {
+      "description": "Steps of the === follow section, or null when absent.",
+      "oneOf": [{ "type": "null" }, { "type": "array", "items": { "$ref": "#/$defs/step" } }]
+    },
+    "refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "count", "line", "at"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "description": "Link target as written, before any '|' display text: Name, Note#Heading, #Heading, Note#^block-id.", "type": "string" },
+          "count": { "type": "integer", "minimum": 1 },
+          "line": { "type": "integer", "minimum": 1 },
+          "at": { "description": "Number of lead steps before the link; where a pattern splices the linked steps in.", "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "marks": {
+      "description": "Panel markers. 'at' is the index of the first lead step in the panel.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["at", "label"],
+        "additionalProperties": false,
+        "properties": {
+          "at": { "type": "integer", "minimum": 0 },
+          "label": { "type": "string" }
+        }
+      }
+    },
+    "diag": { "type": "array", "items": { "$ref": "#/$defs/diagnostic" } }
+  },
+  "$defs": {
+    "foot": { "enum": ["LF", "RF"] },
+    "dir": { "enum": ["fwd", "back", "side", "close", "fs", "bs", "xf", "xb", "ip", "angle"] },
+    "step": {
+      "type": "object",
+      "required": ["line", "n", "foot", "dir", "angle", "size", "count", "turn", "align", "fw",
+        "sway", "rf", "cbm", "cbmp", "pivot", "noweight", "hold", "beats", "pos", "hands", "arms", "note", "ext"],
+      "additionalProperties": false,
+      "properties": {
+        "line": { "type": "integer", "minimum": 1 },
+        "n": { "description": "Written index label, or null.", "type": ["integer", "null"] },
+        "foot": { "$ref": "#/$defs/foot" },
+        "dir": { "$ref": "#/$defs/dir" },
+        "angle": { "description": "Body-relative degrees clockwise when dir is 'angle', normalised to (-180, 180]; else null.", "type": ["number", "null"] },
+        "size": { "description": "Size in strides if written on the step (suffix or modifier); null means use the header or dance default.", "type": ["number", "null"], "minimum": 0 },
+        "count": { "type": "string" },
+        "turn": { "description": "Degrees, positive clockwise.", "type": ["number", "null"] },
+        "align": { "description": "Degrees clockwise from LOD.", "type": ["number", "null"] },
+        "fw": { "description": "Footwork code as written, upper-cased; empty when absent.", "type": "string" },
+        "sway": { "type": "string" },
+        "rf": { "type": "string" },
+        "cbm": { "type": "boolean" },
+        "cbmp": { "type": "boolean" },
+        "pivot": { "type": "boolean" },
+        "noweight": { "type": "boolean" },
+        "hold": { "type": "string" },
+        "beats": { "type": ["number", "null"], "exclusiveMinimum": 0 },
+        "pos": { "description": "Position change, canonical code (CL, PP, …); empty when absent.", "type": "string" },
+        "hands": { "description": "Hand-hold change, canonical (L-R, BOTH, …); empty when absent.", "type": "string" },
+        "arms": { "description": "Arm change, canonical: L:out, R:up, L:in,R:out, or one value for both arms; empty when absent.", "type": "string" },
+        "note": { "type": "string" },
+        "ext": { "description": "x- extension modifiers.", "type": "object", "additionalProperties": { "type": "string" } }
+      }
+    },
+    "diagnostic": {
+      "type": "object",
+      "required": ["level", "code", "line", "msg", "hint"],
+      "additionalProperties": false,
+      "properties": {
+        "level": { "enum": ["error", "warn"] },
+        "code": { "type": "string", "pattern": "^SN[0-9]{3}$" },
+        "line": { "type": "integer", "minimum": 1 },
+        "msg": { "type": "string" },
+        "hint": { "type": "string" }
+      }
+    }
+  }
+}

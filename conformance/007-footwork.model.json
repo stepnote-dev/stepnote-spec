@@ -1,0 +1,213 @@
+{
+  "kind": "figure",
+  "name": "Walk variations",
+  "meter": 4,
+  "tempo": 112,
+  "total": 9,
+  "endAlign": "LOD",
+  "frame0": {
+    "pos": "",
+    "hands": "",
+    "arms": {
+      "L": "",
+      "R": ""
+    }
+  },
+  "steps": [
+    {
+      "i": 0,
+      "foot": "LF",
+      "dir": "fwd",
+      "len": 1,
+      "t0": 0,
+      "dur": 2,
+      "x": -0.24,
+      "y": -1,
+      "rot": 0,
+      "cx": 0,
+      "cy": -0.5,
+      "wx": -0.24,
+      "wy": -1,
+      "from": {
+        "x": -0.24,
+        "y": 0
+      },
+      "contacts": [
+        {
+          "atom": "H",
+          "at": 0
+        },
+        {
+          "atom": "T",
+          "at": 1
+        }
+      ],
+      "frame": {
+        "pos": "",
+        "hands": "",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": []
+    },
+    {
+      "i": 1,
+      "foot": "RF",
+      "dir": "fwd",
+      "len": 1,
+      "t0": 2,
+      "dur": 2,
+      "x": 0.24,
+      "y": -2,
+      "rot": 0,
+      "cx": 0,
+      "cy": -1.5,
+      "wx": 0.24,
+      "wy": -2,
+      "from": {
+        "x": 0.24,
+        "y": 0
+      },
+      "contacts": [
+        {
+          "atom": "F",
+          "at": 0
+        }
+      ],
+      "frame": {
+        "pos": "",
+        "hands": "",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": []
+    },
+    {
+      "i": 2,
+      "foot": "LF",
+      "dir": "fwd",
+      "len": 1,
+      "t0": 4,
+      "dur": 2,
+      "x": -0.24,
+      "y": -3,
+      "rot": 0,
+      "cx": 0,
+      "cy": -2.5,
+      "wx": -0.24,
+      "wy": -3,
+      "from": {
+        "x": -0.24,
+        "y": -1
+      },
+      "contacts": [
+        {
+          "atom": "H",
+          "at": 0
+        },
+        {
+          "atom": "T",
+          "at": 1.5
+        }
+      ],
+      "frame": {
+        "pos": "",
+        "hands": "",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": []
+    },
+    {
+      "i": 3,
+      "foot": "RF",
+      "dir": "fwd",
+      "len": 1,
+      "t0": 6,
+      "dur": 2,
+      "x": 0.24,
+      "y": -4,
+      "rot": 0,
+      "cx": 0,
+      "cy": -3.5,
+      "wx": 0.24,
+      "wy": -4,
+      "from": {
+        "x": 0.24,
+        "y": -2
+      },
+      "contacts": [
+        {
+          "atom": "T",
+          "at": 0
+        },
+        {
+          "atom": "H",
+          "at": 1.5
+        }
+      ],
+      "frame": {
+        "pos": "",
+        "hands": "",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": []
+    },
+    {
+      "i": 4,
+      "foot": "LF",
+      "dir": "fwd",
+      "len": 1,
+      "t0": 8,
+      "dur": 1,
+      "x": -0.24,
+      "y": -5,
+      "rot": 0,
+      "cx": 0,
+      "cy": -4.5,
+      "wx": -0.24,
+      "wy": -5,
+      "from": {
+        "x": -0.24,
+        "y": -3
+      },
+      "contacts": [
+        {
+          "atom": "H",
+          "at": 0
+        },
+        {
+          "atom": "T",
+          "at": 0.5
+        }
+      ],
+      "frame": {
+        "pos": "",
+        "hands": "",
+        "arms": {
+          "L": "",
+          "R": ""
+        }
+      },
+      "change": []
+    }
+  ],
+  "diag": [
+    {
+      "level": "warn",
+      "code": "SN009",
+      "line": 8,
+      "msg": "Footwork \"HT@50%\": Times go on single contacts, not on HT (write H>T).",
+      "hint": "Use H, T, B, F, IE or HT, TH, BF, HF, WF. Times look like H@0>T@70%."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+figure: Waltz box
+dance: waltz
+timing: 1 2 3
+enter: LOD
+exit: LOD
+---
+| Forward half
+1 LF fwd   1
+2 RF side  2
+3 LF close 3
+| Back half
+4 RF back  1
+5 LF side  2
+6 RF close 3
